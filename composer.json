@@ -1,0 +1,20 @@
+{
+    "name": "winstonfranco/api-project",
+    "description": "Laboratorio de API CRUD con JWT y seguridad PHP.",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Winstonfranco\\ApiProject\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Winston Franco",
+            "email": "winstonfranco56@gmail.com"
+        }
+    ],
+    "require": {
+        "firebase/php-jwt": "^7.1"
+    }
+}
